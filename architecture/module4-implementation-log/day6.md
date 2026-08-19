@@ -1,6 +1,6 @@
 # Day 6 — Technical Implementation Log: ZTNA & Faculty Access Rollout
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 6 Implementation Phase  
 **Target Architecture:** Zero Trust Network Access (ZTNA) / Identity-Aware Proxy  
 

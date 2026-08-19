@@ -1,6 +1,6 @@
 # Day 3 — Technical Implementation Log: Security Groups, NACLs & Micro-segmentation
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 3 Implementation Phase  
 **Target Architecture:** AWS Primary (`us-east-1`), Multi-Account Segmentation  
 

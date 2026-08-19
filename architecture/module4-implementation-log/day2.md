@@ -1,6 +1,6 @@
 # Day 2 — Technical Implementation Log: Direct Connect, Backup VPN & Routing
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 2 Implementation Phase  
 **Target Architecture:** Hybrid Connectivity (On-Prem DC `10.10.0.0/16` & GCP `10.30.0.0/16`)  
 

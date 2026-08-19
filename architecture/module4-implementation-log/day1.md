@@ -1,6 +1,6 @@
 # Day 1 — Technical Implementation Log: TGW & VPC Foundation
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 1 Implementation Phase  
 **Target Architecture:** AWS Primary (`us-east-1`), Multi-Account Landing Zone  
 

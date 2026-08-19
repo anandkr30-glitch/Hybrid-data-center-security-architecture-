@@ -1,6 +1,6 @@
 # Day 5 — Technical Implementation Log: Kubernetes Security & NetworkPolicies
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 5 Implementation Phase  
 **Target Architecture:** EKS Cluster `eks-prod-01` & OpenShift `ocp-onprem-01`  
 

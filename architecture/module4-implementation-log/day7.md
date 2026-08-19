@@ -1,6 +1,6 @@
 # Day 7 — Technical Implementation Log: SIEM Integration & End-to-End Verification
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Engineer:** Principal Cloud Security & Network Architect  
+**Engineer:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Date:** Day 7 Implementation Phase  
 **Target Architecture:** Full System Verification & SIEM Centralization  
 

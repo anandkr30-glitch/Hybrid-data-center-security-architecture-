@@ -1,6 +1,6 @@
 # Module 1 — High-Level Architecture & Traffic Flow
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Author:** Principal Cloud Security & Enterprise Network Architect  
+**Author:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Scope:** AWS Primary (`us-east-1`), On-Prem DC (`ocp-onprem-01`), GKE Secondary (`gke-research-01`), ZTNA Access  
 **Document Version:** 1.0.0  
 

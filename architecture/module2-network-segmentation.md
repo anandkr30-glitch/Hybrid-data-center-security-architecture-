@@ -1,6 +1,6 @@
 # Module 2 — Network Infrastructure & Segmentation Blueprints
 **Project:** Riverbend University Hybrid Cloud & Enterprise Network Security  
-**Author:** Principal Cloud Security & Enterprise Network Architect  
+**Author:** Anand Kumar (Cisco Cybersecurity Intern)  
 **Scope:** AWS Primary (`us-east-1`), On-Prem DC (`ocp-onprem-01`), GCP Secondary (`gke-research-01`)  
 **Document Version:** 1.0.0  
 
