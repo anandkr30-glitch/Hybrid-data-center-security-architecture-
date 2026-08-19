@@ -2,7 +2,21 @@
 
 Production-grade network architecture, zero-trust security design, and 7-day step-by-step engineering log for a multi-cloud enterprise network. 
 
-The design bridges an on-premises enterprise data center running Red Hat OpenShift with an AWS multi-account landing zone (`us-east-1`) and a secondary GCP research footprint.
+Developed for the **Cisco Virtual Internship Program 2026 (Cybersecurity Domain)**.
+
+---
+
+## Context & Problem Statement
+
+This project addresses the **Cisco Virtual Internship Program 2026 Cybersecurity Problem Statement**:
+
+> *Many applications are hosted in the enterprise datacenter as well as public cloud today. Most applications and "workloads" are hybrid... Your task is to design a secure hybrid datacenter network architecture that supports applications connecting or using services between private datacenter and public cloud. How should IAM function? What kind of security groups must be utilized? How can applications be segmented in VPCs such that we can mitigate any attack on a single application from spreading into other applications, VPCs or into the enterprise network itself?*
+
+### Project Mandates & Core Architecture
+* **Hybrid Segmentation:** AWS Multi-Account landing zone (`us-east-1`, `10.20.0.0/14` supernet) connected to an On-Prem OpenShift data center (`10.10.0.0/16`) via 10 Gbps Direct Connect + IPsec VPN backup.
+* **Non-Transitive Routing:** AWS Transit Gateway (`tgw-0a1b2c3d`) with explicit route tables (`rtb-tgw-web`, `rtb-tgw-app`, `rtb-tgw-db`) preventing web-tier to database lateral movement.
+* **Container & Kubernetes Security:** Pod Security Standards (Restricted Profile) + 5 Calico/OVN `NetworkPolicy` objects for EKS (`eks-prod-01`) and OpenShift (`ocp-onprem-01`).
+* **Zero Trust & IAM:** Identity-Aware Proxy (ZTNA) with Okta OIDC SSO, CrowdStrike Falcon EDR posture checks, and SPIFFE/SPIRE Istio service mesh cross-cloud mTLS bridge to GCP (`gke-research-01`).
 
 ---
 
@@ -25,13 +39,6 @@ The design bridges an on-premises enterprise data center running Red Hat OpenShi
 |                          └──────────────────┴──────────────────┴──────────────────┘                |
 +---------------------------------------------------------------------------------------------------+
 ```
-
-### Core Specs
-* **CIDR Supernet:** `10.20.0.0/14` allocated across 6 AWS accounts (`network-hub`, `prod-web`, `prod-app`, `prod-db`, `shared-services`, `mgmt`).
-* **Hybrid Connectivity:** 10 Gbps AWS Direct Connect with sub-second BFD failover ($300\text{ ms} \times 3$) to dual IPsec VPN tunnels over internet.
-* **Routing Isolation:** Transit Gateway with disabled default propagation; explicit route tables (`rtb-tgw-web`, `rtb-tgw-app`, `rtb-tgw-db`) enforcing non-transitive web-to-database isolation.
-* **Kubernetes Hardening:** Pod Security Standards (Restricted Profile) + 5 Calico/OVN `NetworkPolicy` objects for EKS (`eks-prod-01`) and OpenShift (`ocp-onprem-01`).
-* **Zero Trust & Identity:** Identity-Aware Proxy (ZTNA) with Okta OIDC SSO, CrowdStrike Falcon EDR posture checks, and SPIFFE/SPIRE Istio service mesh cross-cloud mTLS bridge.
 
 ---
 
@@ -124,6 +131,7 @@ kubectl exec -it -n teaching-app deployment/teaching-app-backend -- nc -zv -w 3 
 
 | Parameter | Value |
 | :--- | :--- |
+| **Program** | Cisco Virtual Internship Program 2026 (Cybersecurity Domain) |
 | **AWS Region** | `us-east-1` |
 | **On-Prem Subnet** | `10.10.0.0/16` (`ocp-onprem-01`) |
 | **Cloud Supernet** | `10.20.0.0/14` |
