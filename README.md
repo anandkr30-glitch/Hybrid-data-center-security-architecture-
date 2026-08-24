@@ -26,6 +26,14 @@ This project addresses the **Cisco Virtual Internship Program 2026 Cybersecurity
 
 ---
 
+## Cisco Packet Tracer Simulation Solution (.pkt)
+
+The interactive Packet Tracer simulation topology with verified 0% packet loss, Cisco ASA 5506-X DMZ firewall stateful inspection, sticky MAC port-security, and AAA TACACS+ server is available in the repository at:
+
+👉 [**architecture/Riverbend_Hybrid_Security_Architecture.pkt**](architecture/Riverbend_Hybrid_Security_Architecture.pkt)
+
+---
+
 ## Network Architecture Overview
 
 ```
