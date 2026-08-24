@@ -20,6 +20,12 @@ This project addresses the **Cisco Virtual Internship Program 2026 Cybersecurity
 
 ---
 
+## Network Architecture Diagram
+
+![Hybrid Enterprise Cloud Security Architecture](architecture/hybrid_security_flowchart.jpg)
+
+---
+
 ## Network Architecture Overview
 
 ```
